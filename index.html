@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>李捷物理</title>
+<meta name="description" content="高中物理互動學習：動手操作模擬實驗，再用題庫練習講義範例、變化題與學測題。">
+<meta property="og:title" content="李捷物理"><meta property="og:description" content="互動實驗與題庫">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230a0c10%27/%3E%3Cpath d=%27M6 24V8M6 24H26M6 24L22 10%27 stroke=%27%2300d4ff%27 stroke-width=%273%27 fill=%27none%27/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#0a0c10;--card:#141923;--line:#2c3749;--ink:#f0f3f8;--dim:#a6b3c7;--c:#00d4ff;--y:#ffcc00}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+header,main,footer{width:100%;max-width:960px;margin:0 auto;padding-inline:16px}
+header{padding-top:clamp(28px,8vh,84px);padding-bottom:24px}
+h1{margin:0;font-size:clamp(32px,8vw,46px);line-height:1.2}
+header p{margin:8px 0 0;color:var(--dim)}
+main{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+a.card{display:flex;flex-direction:column;color:inherit;text-decoration:none;background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+a.card:hover{border-color:var(--k)}
+a.card:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.lab{--k:var(--c)}.quiz{--k:var(--y)}
+svg{display:block;width:100%;height:150px;background:#0d1118}
+.t{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+h2{margin:0;font-size:24px;line-height:1.3}
+.t p{margin:6px 0 16px;color:var(--dim)}
+.go{margin-top:auto;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--k);color:#00131a;font-weight:700}
+.swing{transform-origin:160px 14px;animation:s 1.5s ease-in-out infinite alternate}
+@keyframes s{from{transform:rotate(26deg)}to{transform:rotate(-26deg)}}
+@media (prefers-reduced-motion:reduce){.swing{animation:none;transform:rotate(26deg)}}
+@media (max-width:719px){header{padding-top:28px;padding-bottom:18px}main{gap:14px}svg{height:84px}.t{padding:12px 16px 16px}.t p{margin-bottom:12px}}
+footer{margin-top:auto;padding-block:32px 24px;color:var(--dim);font-size:15px}
+</style>
+</head>
+<body>
+<header><h1>李捷物理</h1><p>先動手做實驗看懂現象，再用題庫練熟。</p></header>
+<main>
+  <a class="card lab" href="https://overgipy.github.io/GP-Physics/">
+    <svg viewBox="0 0 320 150" aria-hidden="true"><path d="M160 14V126" stroke="#2c3749" stroke-width="2" stroke-dasharray="5 5"/><path d="M111 113A110 110 0 0 0 209 113" fill="none" stroke="#2c3749" stroke-width="2"/><path d="M120 14H200" stroke="#a6b3c7" stroke-width="4"/><g class="swing"><path d="M160 14V124" stroke="#f0f3f8" stroke-width="2.5"/><circle cx="160" cy="124" r="13" fill="#00d4ff"/></g></svg>
+    <div class="t"><h2>物理實驗室</h2><p>力學、熱學、波動光學、電磁學、近代物理，拖一拖、調數值，直接看結果。</p><span class="go">進入實驗室</span></div>
+  </a>
+  <a class="card quiz" href="https://overgipy.github.io/physics-quiz/">
+    <svg viewBox="0 0 320 150" aria-hidden="true"><g fill="none" stroke="#2c3749" stroke-width="2"><rect x="70" y="18" width="180" height="32" rx="7"/><rect x="70" y="100" width="180" height="32" rx="7"/></g><rect x="70" y="59" width="180" height="32" rx="7" fill="#2a2508" stroke="#ffcc00" stroke-width="2.5"/><g fill="#2c3749"><circle cx="90" cy="34" r="6"/><circle cx="90" cy="116" r="6"/><rect x="108" y="31" width="96" height="6" rx="3"/><rect x="108" y="113" width="78" height="6" rx="3"/></g><path d="M84 75l5 5 9-11" fill="none" stroke="#ffcc00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="108" y="72" width="118" height="6" rx="3" fill="#ffcc00"/></svg>
+    <div class="t"><h2>物理題庫</h2><p>講義範例、變化題與學測物理專區，每題都有詳解和動畫。</p><span class="go">進入題庫</span></div>
+  </a>
+</main>
+<footer>© 2027 李捷物理</footer>
+</body>
+</html>
